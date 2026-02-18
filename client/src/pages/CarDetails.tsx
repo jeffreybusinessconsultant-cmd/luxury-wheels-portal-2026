@@ -62,7 +62,7 @@ export default function CarDetails() {
             <div className="flex flex-col items-end">
               {car.pricePerDay && (
                 <>
-                  <span className="text-4xl font-bold text-primary">${car.pricePerDay}</span>
+                  <span className="text-4xl font-bold text-primary">₹{car.pricePerDay.toLocaleString('en-IN')}</span>
                   <span className="text-sm uppercase tracking-widest text-muted-foreground">Per Day</span>
                 </>
               )}

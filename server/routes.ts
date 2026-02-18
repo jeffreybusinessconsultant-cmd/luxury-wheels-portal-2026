@@ -80,7 +80,7 @@ async function seedDatabase() {
       category: "SUV",
       description: "The pinnacle of refined capability and luxury.",
       features: ["Massage Seats", "Executive Class Rear Seating", "Meridian Sound System"],
-      pricePerDay: 500,
+      pricePerDay: 45000,
       isAvailable: true
     });
     await storage.createCar({
@@ -91,7 +91,7 @@ async function seedDatabase() {
       category: "Sedan",
       description: "The world's best luxury sedan.",
       features: ["MBUX Interior Assistant", "Rear-Axle Steering", "Burmester 4D Surround Sound"],
-      pricePerDay: 450,
+      pricePerDay: 35000,
       isAvailable: true
     });
     await storage.createCar({
@@ -102,7 +102,7 @@ async function seedDatabase() {
       category: "Luxury",
       description: "Pure expression. The most technologically advanced Rolls-Royce yet.",
       features: ["Starlight Headliner", "Bespoke Audio", "Effortless Doors"],
-      pricePerDay: 1200,
+      pricePerDay: 120000,
       isAvailable: true
     });
     await storage.createCar({
@@ -113,7 +113,7 @@ async function seedDatabase() {
       category: "SUV",
       description: "The first Super Sport Utility Vehicle in the world.",
       features: ["ANIMA Selector", "Carbon Ceramic Brakes", "4.0L V8 Twin-Turbo"],
-      pricePerDay: 900,
+      pricePerDay: 85000,
       isAvailable: true
     });
   }
@@ -123,19 +123,19 @@ async function seedDatabase() {
     // Seed Plans
     await storage.createMembershipPlan({
       name: "Silver Tier",
-      price: "$1,500/mo",
+      price: "₹1,25,000/mo",
       description: "Entry-level access to our premium fleet.",
       features: ["Access to Tier 1 vehicles", "5 days/month", "Standard Concierge", "Insurance Included"]
     });
     await storage.createMembershipPlan({
       name: "Gold Tier",
-      price: "$3,000/mo",
+      price: "₹2,50,000/mo",
       description: "Enhanced access with priority booking.",
       features: ["Access to Tier 1 & 2 vehicles", "10 days/month", "Priority Concierge", "Insurance Included", "Free Delivery"]
     });
     await storage.createMembershipPlan({
       name: "Black Tier",
-      price: "$5,000/mo",
+      price: "₹4,50,000/mo",
       description: "Unlimited luxury without compromise.",
       features: ["Full Fleet Access", "Unlimited days", "Dedicated Lifestyle Manager", "Global Access", "Chauffeur Service"]
     });

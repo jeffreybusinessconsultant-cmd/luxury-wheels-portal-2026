@@ -54,7 +54,7 @@ export default function Membership() {
                   
                   <h3 className="font-heading text-2xl text-white mb-2">{plan.name}</h3>
                   <div className="mb-6">
-                    <span className="text-3xl md:text-4xl font-bold text-primary">{plan.price}</span>
+                    <span className="text-3xl md:text-4xl font-bold text-primary">{plan.price.replace('$', '₹')}</span>
                   </div>
                   
                   <p className="text-muted-foreground text-sm mb-8 leading-relaxed">

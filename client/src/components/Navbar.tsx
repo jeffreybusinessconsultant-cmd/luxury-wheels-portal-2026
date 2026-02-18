@@ -10,8 +10,11 @@ export function Navbar() {
 
   const links = [
     { href: "/", label: "Home" },
-    { href: "/fleet", label: "Fleet" },
+    { href: "/fleet", label: "Browse Cars" },
     { href: "/membership", label: "Membership" },
+    { href: "/about", label: "About Us" },
+    { href: "/faqs", label: "FAQs" },
+    { href: "/privacy", label: "Privacy Policy" },
     { href: "/contact", label: "Contact" },
   ];
 

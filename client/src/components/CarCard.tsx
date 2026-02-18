@@ -39,7 +39,7 @@ export function CarCard({ car }: CarCardProps) {
           </div>
           {car.pricePerDay && (
             <div className="text-right">
-              <p className="text-primary font-bold text-lg">${car.pricePerDay}</p>
+              <p className="text-primary font-bold text-lg">₹{car.pricePerDay.toLocaleString('en-IN')}</p>
               <p className="text-xs text-muted-foreground uppercase tracking-wider">Per Day</p>
             </div>
           )}

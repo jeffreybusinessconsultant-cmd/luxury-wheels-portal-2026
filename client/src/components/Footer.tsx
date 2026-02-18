@@ -28,9 +28,9 @@ export function Footer() {
           <div>
             <h4 className="font-heading text-lg mb-6 text-white">Contact</h4>
             <ul className="space-y-3 text-sm text-muted-foreground">
-              <li>123 Luxury Lane, Beverly Hills, CA</li>
-              <li>concierge@privewheels.com</li>
-              <li>+1 (555) 000-0000</li>
+              <li>Level 10, DLF Cyber City, Tower B, Phase III, Gurgaon, Haryana 122002, India</li>
+              <li>concierge@privewheels.in</li>
+              <li>+91 98765 43210</li>
             </ul>
           </div>
 

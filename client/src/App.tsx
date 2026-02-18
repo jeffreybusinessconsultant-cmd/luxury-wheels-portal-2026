@@ -11,6 +11,7 @@ import Fleet from "@/pages/Fleet";
 import CarDetails from "@/pages/CarDetails";
 import Membership from "@/pages/Membership";
 import Contact from "@/pages/Contact";
+import About from "@/pages/About";
 
 function Router() {
   return (
@@ -20,6 +21,7 @@ function Router() {
       <Route path="/fleet/:id" component={CarDetails} />
       <Route path="/membership" component={Membership} />
       <Route path="/contact" component={Contact} />
+      <Route path="/about" component={About} />
       <Route component={NotFound} />
     </Switch>
   );
